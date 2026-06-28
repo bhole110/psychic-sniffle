@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BDGPLAY</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Inter,sans-serif;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    padding:24px;
+    background:radial-gradient(circle at top,#0d47a1 0%,#08111f 45%,#000 100%);
+    color:#fff;
+}
+
+.wrapper{
+    width:100%;
+    max-width:380px;
+}
+
+.logo{
+    font-size:2.2rem;
+    font-weight:800;
+    background:linear-gradient(90deg,#00ff00,#4ff9ff,#9d4dff);
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+    margin-bottom:16px;
+}
+
+.subtitle{
+    color:#c7d2fe;
+    line-height:1.7;
+    margin-bottom:30px;
+}
+
+.btn{
+    display:inline-block;
+    width:100%;
+    max-width:280px;
+    padding:16px 20px;
+    border-radius:16px;
+    background:linear-gradient(90deg,#00c6ff,#0072ff);
+    color:#fff;
+    text-decoration:none;
+    font-weight:800;
+    font-size:17px;
+    box-shadow:0 0 24px rgba(0,114,255,.45);
+    transition:.18s ease;
+}
+
+.btn:active{
+    transform:scale(.97);
+}
+
+.footer{
+    margin-top:26px;
+    color:#8a94b8;
+    font-size:13px;
+}
+</style>
+
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){
+if(f.fbq)return;
+n=f.fbq=function(){
+n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)
+};
+if(!f._fbq)f._fbq=n;
+n.push=n;
+n.loaded=!0;
+n.version='2.0';
+n.queue=[];
+t=b.createElement(e);
+t.async=!0;
+t.src=v;
+s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s);
+}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+
+fbq('init','1023154263428153');
+fbq('track','PageView');
+</script>
+
+</head>
+
+<body>
+
+<div class="wrapper">
+
+<div class="logo">𝐓𝐄𝐀𝐌 𝐌𝐎𝐍𝐄𝐘</div>
+
+<div class="subtitle">
+💎 Best Agent Deals Available<br>
+🤝 Long Term Support & Guidance<br>
+JOIN TELEGRAM
+</div>
+
+<a class="btn" href="https://telegram.me/+o3pJxxyPiEowMGE1">
+JOIN TELEGRAM
+</a>
+
+<div class="footer">
+© bholenotop All rights reserved.
+</div>
+
+</div>
+
+<script>
+document.addEventListener("DOMContentLoaded",function(){
+
+const btn=document.querySelector(".btn");
+
+btn.addEventListener("click",function(){
+
+// Vibrate on supported devices
+if(navigator.vibrate){
+navigator.vibrate([30,20,30]);
+}
+
+});
+
+});
+</script>
+
+</body>
+</html>
